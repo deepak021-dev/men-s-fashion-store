@@ -1,0 +1,1 @@
+A modern full-stack e-commerce web application designed specifically for men’s fashion. The platform allows users to browse stylish clothing collections, manage carts, and place orders, while admins can control products, categories, and orders through a powerful dashboard.

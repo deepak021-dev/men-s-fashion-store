@@ -1,0 +1,87 @@
+:root {
+  --bg: #0f172a;
+  --panel: #111827;
+  --accent: #22d3ee;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --border: #1f2937;
+  --error: #f87171;
+  --success: #34d399;
+  --font: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: radial-gradient(circle at 20% 20%, #0b1224, #0f172a 45%), radial-gradient(circle at 80% 10%, #0b1728, #0f172a 55%);
+  color: var(--text);
+  min-height: 100vh;
+}
+header {
+  padding: 32px 24px 16px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: -0.02em;
+}
+header p { margin: 6px 0 0; color: var(--muted); }
+
+main { max-width: 1080px; margin: 0 auto; padding: 0 24px 32px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+.card h2 { margin-top: 0; margin-bottom: 12px; font-size: 1.1rem; }
+
+form { display: flex; flex-direction: column; gap: 10px; }
+input, button {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 12px;
+  font-size: 0.95rem;
+  background: #0b1220;
+  color: var(--text);
+}
+input:focus { outline: 1px solid var(--accent); }
+button {
+  background: linear-gradient(135deg, #0ea5e9, #22d3ee);
+  color: #0b1220;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.12s ease;
+}
+button:hover { transform: translateY(-1px); box-shadow: 0 10px 20px rgba(34,211,238,0.2); }
+button:active { transform: translateY(0); }
+
+.msg { min-height: 20px; font-size: 0.9rem; color: var(--muted); margin-top: 6px; }
+.msg.error { color: var(--error); }
+.msg.success { color: var(--success); }
+
+.code {
+  background: #0b1220;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  min-height: 120px;
+  color: #acb3bb;
+  overflow-x: auto;
+}
+
+footer { text-align: center; color: var(--muted); padding: 12px 0 24px; font-size: 0.85rem; }
+.hint { color: var(--muted); font-size: 0.9rem; margin: 6px 0 0; }
+
+@media (max-width: 640px) {
+  header h1 { font-size: 1.8rem; }
+}
